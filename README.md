@@ -37,7 +37,7 @@ En cambio, **Vertex AI** sería más apropiado para una **gran empresa** con nec
 5. Para probar el proyecto debe clonar el repositorio:
 
    ```bash
-   git clone https://github.com/alonso-p/Python_para_ciencia_de_datos.git
+   git clone https://github.com/Alexis217/llm_via_api.git
    ```
 
    luego crear el el entorno virtual:
